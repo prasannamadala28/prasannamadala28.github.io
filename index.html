@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prasanna Madala | Cyber Security</title>
+<meta name="claude:search" content="A dark, cyber-themed one-page portfolio for a cyber security graduate seeking SOC analyst and junior security roles. It features an animated attack-detection hero, a live-style terminal, service cards, peer-reviewed research results with a chart, skills, a career timeline, certificates and contact details. Black background with glowing green accents, like a security operations console.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#06090d;--panel:#0d1319;--panel2:#111a22;--line:#1d2a35;--ink:#e8f1f5;--dim:#8fa3b0;--acc:#19f0a0;--acc2:#0fb8ff;--red:#ff3d5a;color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Space Grotesk",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{line-height:1.08;margin:0;font-weight:700}
+h2{font-size:clamp(30px,4.2vw,46px);margin-bottom:12px}
+.kick{font:600 14px "JetBrains Mono",monospace;color:var(--acc);margin:0 0 10px}
+.sub{color:var(--dim);max-width:62ch;margin:0 0 34px}
+a{color:inherit}
+.band{padding-block:clamp(48px,7vw,100px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.mono{font-family:"JetBrains Mono",monospace}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:9;background:#06090dcc;backdrop-filter:blur(10px);border-bottom:1px solid var(--line);padding-inline:max(5vw,16px)}
+nav .wrap{display:flex;align-items:center;gap:20px;min-height:64px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:700;margin-right:auto;white-space:nowrap}
+.logo svg{width:28px;height:28px}
+nav .links{display:flex;gap:22px;overflow-x:auto}
+nav .links a{flex:none;text-decoration:none;color:var(--dim);font-size:15px;padding:10px 0}
+nav .links a:hover{color:var(--acc)}
+</style>
+<nav><div class="wrap">
+  <div class="logo"><svg viewBox="0 0 28 28"><path d="M14 2l10 4v7c0 7-4.5 11-10 13C8.5 24 4 20 4 13V6z" fill="none" stroke="#19f0a0" stroke-width="2.2"/><path d="M9.5 14l3 3 6-6" fill="none" stroke="#19f0a0" stroke-width="2.2"/></svg>Prasanna Madala</div>
+  <div class="links"><a href="#services">What I do</a><a href="#research">Research</a><a href="#skills">Skills</a><a href="#journey">Journey</a><a href="#contact">Contact</a></div>
+</div></nav>
+
+<style>
+.hero{position:relative;overflow:hidden;background:radial-gradient(900px 500px at 80% 30%,#0fb8ff14,transparent 60%),radial-gradient(700px 500px at 10% 90%,#19f0a012,transparent 60%),var(--bg)}
+.hero::before{content:"";position:absolute;inset:0;background-image:linear-gradient(#ffffff08 1px,transparent 1px),linear-gradient(90deg,#ffffff08 1px,transparent 1px);background-size:44px 44px;mask-image:radial-gradient(ellipse at center,#000 30%,transparent 80%);pointer-events:none}
+.hero .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(28px,4vw,64px);align-items:center;min-height:min(72vh,620px)}
+.pill{display:inline-flex;align-items:center;gap:8px;border:1px solid #19f0a055;background:#19f0a010;color:var(--acc);padding:6px 12px;border-radius:99px;font:600 13px "JetBrains Mono",monospace}
+.pill i{width:8px;height:8px;border-radius:50%;background:var(--acc);box-shadow:0 0 10px var(--acc);animation:blink 1.4s infinite}
+@keyframes blink{50%{opacity:.3}}
+.hero h1{font-size:clamp(44px,6.6vw,84px);margin:18px 0 6px;letter-spacing:-.02em}
+.hero h1 span{color:var(--acc);text-shadow:0 0 30px #19f0a066}
+.typed{font:600 clamp(17px,2vw,21px) "JetBrains Mono",monospace;color:var(--acc2);min-height:1.6em;margin:6px 0 18px}
+.typed::after{content:"▋";color:var(--acc);animation:blink 1s infinite;margin-left:2px}
+.hero p.lead{color:#c3d2da;max-width:56ch}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:50px;padding:0 22px;border-radius:10px;font-weight:700;text-decoration:none;border:1px solid var(--line);background:var(--panel)}
+.btn.primary{background:var(--acc);border-color:var(--acc);color:#04130d;box-shadow:0 0 28px #19f0a055}
+.btn:hover{transform:translateY(-1px)}
+.btn:focus-visible{outline:3px solid var(--acc2);outline-offset:3px}
+.viz{position:relative;background:linear-gradient(180deg,#0d1319,#0a0f14);border:1px solid var(--line);border-radius:16px;box-shadow:0 30px 80px #000a,0 0 0 1px #19f0a01a inset}
+.viz .bar{display:flex;align-items:center;gap:8px;padding:12px 16px;border-bottom:1px solid var(--line);font:13px "JetBrains Mono",monospace;color:var(--dim)}
+.viz .bar b{width:10px;height:10px;border-radius:50%;background:#2a3a46}
+.viz .bar b:first-child{background:var(--red)}
+.viz .bar span{margin-left:auto;color:var(--acc)}
+.viz svg{display:block;width:100%;height:auto}
+.flow{stroke-dasharray:6 10;animation:dash 2.4s linear infinite}
+.flow.hot{animation-duration:1.3s}
+@keyframes dash{to{stroke-dashoffset:-64}}
+@media(max-width:900px){.hero .wrap{grid-template-columns:minmax(0,1fr);min-height:0;padding-top:20px}}
+</style>
+<header class="band hero"><div class="wrap">
+  <div>
+    <span class="pill"><i></i>Open to SOC &amp; security roles · Ireland</span>
+    <h1>Prasanna<br><span>Madala</span></h1>
+    <div class="typed" id="typed" aria-live="polite">SOC Analyst (Level 1)</div>
+    <p class="lead">Cyber security graduate (MSc, TUS, 2.1). I caught real brute-force attackers hitting a live AWS server, monitored them in Splunk and tested an AI model that separates real threats from false positives. Peer-reviewed and presented at ICECER 2026, Istanbul.</p>
+    <div class="btns"><a class="btn primary" href="#research">View my research</a><a class="btn" href="#contact">Get in touch</a><a class="btn" href="https://www.linkedin.com/in/prasannamadala">LinkedIn ↗</a></div>
+  </div>
+  <div class="viz">
+    <div class="bar"><b></b><b></b><b></b>ssh-monitor · aws-ec2<span id="clock">● LIVE</span></div>
+    <svg viewBox="0 0 620 400" role="img" aria-label="Attack traffic from 55 IP addresses flowing into an AWS EC2 server, analysed by Splunk and an Isolation Forest model">
+      <defs>
+        <linearGradient id="srv" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1a2631"/><stop offset="1" stop-color="#0f171e"/></linearGradient>
+      </defs>
+      <g font-family="JetBrains Mono, monospace" font-size="12" fill="#8fa3b0">
+        <text x="22" y="34" fill="#e8f1f5" font-weight="600">attacker_ips = 55</text>
+        <g id="ips"></g>
+        <rect x="16" y="222" width="168" height="42" rx="6" fill="#ff3d5a12" stroke="#ff3d5a" stroke-dasharray="5 4"/>
+        <text x="20" y="284" fill="#ff3d5a">coordinated: one</text>
+        <text x="20" y="300" fill="#ff3d5a">network range</text>
+        <g id="lines"></g>
+        <rect x="360" y="120" width="150" height="230" rx="10" fill="url(#srv)" stroke="#1d2a35"/>
+        <text x="435" y="108" text-anchor="middle" fill="#e8f1f5" font-weight="600">EC2 · Ubuntu</text>
+        <g id="slots"></g>
+        <text x="435" y="334" text-anchor="middle" fill="#8fa3b0" font-size="11">:22  :8000 open</text>
+        <rect x="532" y="150" width="76" height="62" rx="8" fill="#0fb8ff14" stroke="#0fb8ff"/>
+        <text x="570" y="177" text-anchor="middle" fill="#0fb8ff" font-weight="600">Splunk</text>
+        <text x="570" y="195" text-anchor="middle" font-size="10">dashboards</text>
+        <rect x="532" y="240" width="76" height="72" rx="8" fill="#19f0a018" stroke="#19f0a0"/>
+        <text x="570" y="266" text-anchor="middle" fill="#19f0a0" font-weight="600">Isolation</text>
+        <text x="570" y="282" text-anchor="middle" fill="#19f0a0" font-weight="600">Forest</text>
+        <text x="570" y="300" text-anchor="middle" font-size="10">flags attacks</text>
+        <path d="M510 181 H532 M510 276 H532" stroke="#2f4250" stroke-width="2"/>
+        <text x="360" y="52" fill="#19f0a0">F1 0.356 @ 5.1% FP</text>
+        <text x="360" y="70">tuned → F1 0.579</text>
+      </g>
+    </svg>
+  </div>
+</div></header>
+
+<style>
+.stats{border-block:1px solid var(--line);background:var(--panel);padding-inline:max(5vw,16px)}
+.stats .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.stat{padding:26px 16px 26px 0;border-right:1px solid var(--line)}
+.stat:last-child{border-right:0}
+.stat b{display:block;font-size:clamp(28px,3.6vw,42px);line-height:1;color:var(--acc)}
+.stat span{display:block;margin-top:8px;color:var(--dim);font-size:14px}
+@media(max-width:760px){.stats .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}.stat:nth-child(2){border-right:0}.stat:nth-child(-n+2){border-bottom:1px solid var(--line)}}
+</style>
+<section class="stats"><div class="wrap">
+  <div class="stat"><b>55</b><span>attacker IPs investigated</span></div>
+  <div class="stat"><b>5.1%</b><span>false-positive rate</span></div>
+  <div class="stat"><b>5x+</b><span>better than the baseline</span></div>
+  <div class="stat"><b>MSc 2.1</b><span>Cyber security, TUS</span></div>
+</div></section>
+
+<style>
+.cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:24px;transition:border-color .2s,transform .2s}
+.card:hover{border-color:#19f0a088;transform:translateY(-3px)}
+.ico{width:52px;height:52px;border-radius:12px;display:grid;place-items:center;background:#19f0a014;border:1px solid #19f0a044;margin-bottom:16px}
+.ico svg{width:28px;height:28px}
+.card h3{font-size:19px;margin-bottom:8px}
+.card p{color:var(--dim);margin:0;font-size:15px}
+@media(max-width:1000px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.cards{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="services" class="band"><div class="wrap">
+  <p class="kick">// what I do</p>
+  <h2>How I work as an analyst</h2>
+  <p class="sub">The same steps I used in my research map straight onto a Level-1 SOC shift.</p>
+  <div class="cards" id="cards"></div>
+</div></section>
+
+<style>
+#research{background:linear-gradient(180deg,var(--bg),#081017)}
+.rg{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start}
+.paper h3{font-size:clamp(20px,2.2vw,26px);margin-bottom:14px}
+.paper p{color:#c3d2da}
+.meta{font-size:14px;color:var(--dim)}
+.term{background:#03060a;border:1px solid var(--line);border-radius:12px;overflow:hidden;margin-top:22px}
+.term .bar{display:flex;gap:7px;padding:10px 14px;border-bottom:1px solid var(--line)}
+.term .bar b{width:10px;height:10px;border-radius:50%;background:#2a3a46}
+.term pre{margin:0;padding:16px;font:13px/1.7 "JetBrains Mono",monospace;color:#a9bcc7;overflow-x:auto;min-height:220px}
+.term .g{color:var(--acc)}.term .r{color:var(--red)}.term .b{color:var(--acc2)}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:24px}
+.panel h4{margin:0 0 18px;font-size:17px}
+.brow{display:grid;grid-template-columns:130px minmax(0,1fr);gap:12px;align-items:center;margin-bottom:14px;font-size:14px;color:var(--dim)}
+.track{height:32px;background:#0a1016;border-radius:8px;overflow:hidden;position:relative}
+.fill{height:100%;border-radius:8px;display:flex;align-items:center;justify-content:flex-end;padding-right:10px;font:600 13px "JetBrains Mono",monospace;color:#04130d;white-space:nowrap}
+.f1{width:12%;background:#3a4d5a;color:var(--ink);justify-content:flex-start;padding-left:8px;overflow:visible}
+.f2{width:61%;background:var(--acc2)}
+.f3{width:100%;background:var(--acc);box-shadow:0 0 20px #19f0a055}
+.steps{list-style:none;margin:22px 0 0;padding:0;counter-reset:s}
+.steps li{display:grid;grid-template-columns:38px minmax(0,1fr);gap:10px;padding:11px 0;border-top:1px solid var(--line);font-size:15px;color:#c3d2da}
+.steps li::before{counter-increment:s;content:"0" counter(s);font:600 14px "JetBrains Mono",monospace;color:var(--acc)}
+.steps b{color:var(--ink)}
+@media(max-width:900px){.rg{grid-template-columns:minmax(0,1fr)}.brow{grid-template-columns:100px minmax(0,1fr)}}
+</style>
+<section id="research" class="band"><div class="wrap">
+  <p class="kick">// featured research</p>
+  <h2>Catching SSH brute-force attacks with AI</h2>
+  <p class="sub">Peer-reviewed and presented at ICECER 2026, Istanbul (3–5 December 2026).</p>
+  <div class="rg">
+    <div class="paper">
+      <h3>AI-Based Anomaly Detection of SSH Brute-Force Attacks Using Live Cloud Security Logs</h3>
+      <p>I ran an internet-facing Ubuntu server on AWS EC2 for about three weeks and captured every SSH login attempt. Attackers found it fast. I then tested whether an unsupervised AI model could separate brute-force attacks from normal traffic, the exact judgement a SOC analyst makes when triaging alerts.</p>
+      <div class="term" aria-label="Illustration of the research workflow as terminal steps">
+        <div class="bar"><b></b><b></b><b></b></div>
+        <pre id="term"></pre>
+      </div>
+      <p class="meta" style="margin-top:10px">Terminal is an illustration of the workflow; the figures shown are the published results. Co-authors: N. Colgan, E. Fallon, M. N. Abbas.</p>
+    </div>
+    <div>
+      <div class="panel">
+        <h4>Detection quality · F1 score (higher is better)</h4>
+        <div class="brow"><span>LOF baseline</span><div class="track"><div class="fill f1"><span style="position:absolute;left:calc(12% + 10px)">under 0.07</span></div></div></div>
+        <div class="brow"><span>Isolation Forest</span><div class="track"><div class="fill f2">0.356</div></div></div>
+        <div class="brow"><span>After tuning</span><div class="track"><div class="fill f3">0.579</div></div></div>
+        <p class="meta" style="margin:6px 0 0">More than 5x the baseline at a 5.1% false-positive rate. The baseline bar shows its upper limit.</p>
+      </div>
+      <ol class="steps">
+        <li><div><b>Exposed a live server</b> · AWS EC2, ports 22 and 8000 open</div></li>
+        <li><div><b>Collected evidence</b> · ~3 weeks of SSH logs in one timeline</div></li>
+        <li><div><b>Monitored in Splunk</b> · dashboards for login activity</div></li>
+        <li><div><b>Tested AI detection</b> · Isolation Forest vs LOF baseline</div></li>
+        <li><div><b>Validated</b> · controlled Hydra brute-force test</div></li>
+        <li><div><b>Tuned and reported</b> · F1 raised to 0.579</div></li>
+      </ol>
+    </div>
+  </div>
+</div></section>
+
+<style>
+.sk{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.skc{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:24px}
+.skc.main{border-color:#19f0a066;box-shadow:0 0 0 1px #19f0a022 inset}
+.skc h3{font-size:18px;margin-bottom:14px;display:flex;align-items:center;gap:10px}
+.skc h3 i{font:600 12px "JetBrains Mono",monospace;font-style:normal;color:var(--acc);border:1px solid #19f0a055;padding:2px 8px;border-radius:99px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips span{background:#0a1016;border:1px solid var(--line);border-radius:8px;padding:7px 11px;font-size:14px;color:#c3d2da}
+.skc.main .chips span{border-color:#19f0a044;color:var(--ink)}
+@media(max-width:900px){.sk{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="skills" class="band"><div class="wrap">
+  <p class="kick">// skills</p>
+  <h2>My toolkit</h2>
+  <p class="sub">Hands-on skills come from my research. Academic knowledge comes from my MSc and self-study.</p>
+  <div class="sk">
+    <div class="skc main"><h3>Hands-on <i>proven</i></h3><div class="chips" id="sk1"></div></div>
+    <div class="skc"><h3>Academic knowledge <i>MSc</i></h3><div class="chips" id="sk2"></div></div>
+    <div class="skc"><h3>Learning next <i>2027</i></h3><div class="chips" id="sk3"></div></div>
+  </div>
+</div></section>
+
+<style>
+#journey{background:#081017}
+.tl{position:relative;margin-left:10px;border-left:2px solid var(--line);padding-left:28px}
+.ev{position:relative;margin-bottom:26px;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:20px 22px}
+.ev::before{content:"";position:absolute;left:-38px;top:24px;width:16px;height:16px;border-radius:50%;background:var(--bg);border:3px solid var(--dim)}
+.ev.hot::before{border-color:var(--acc);box-shadow:0 0 14px var(--acc)}
+.ev .when{font:600 13px "JetBrains Mono",monospace;color:var(--acc)}
+.ev h3{font-size:19px;margin:6px 0 2px}
+.ev .where{color:var(--dim);font-size:14px}
+.ev ul{margin:10px 0 0;padding-left:18px;color:#c3d2da;font-size:15px}
+</style>
+<section id="journey" class="band"><div class="wrap">
+  <p class="kick">// journey</p>
+  <h2>Education and experience</h2>
+  <p class="sub">From computer science to cyber security research.</p>
+  <div class="tl" id="tl"></div>
+</div></section>
+
+<style>
+.certs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.cert{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:20px;display:grid;grid-template-columns:40px minmax(0,1fr);gap:14px;align-items:center}
+.cert svg{width:40px;height:40px}
+.cert b{display:block;line-height:1.3}
+.cert small{color:var(--dim)}
+@media(max-width:1000px){.certs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.certs{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" style="padding-top:0;background:#081017"><div class="wrap">
+  <p class="kick">// certificates</p>
+  <h2 style="margin-bottom:26px">Certificates</h2>
+  <div class="certs" id="certs"></div>
+</div></section>
+
+<style>
+#contact{position:relative;overflow:hidden;background:radial-gradient(700px 400px at 50% 0%,#19f0a01c,transparent 70%),var(--bg);text-align:center}
+#contact h2{font-size:clamp(34px,5vw,58px)}
+#contact .sub{margin-inline:auto}
+.ct{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;text-align:left;margin-top:10px;max-width:860px;margin-inline:auto}
+.cbox{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:22px}
+.cbox span{display:block;font:600 12px "JetBrains Mono",monospace;color:var(--acc);margin-bottom:6px}
+.cbox b{font-size:clamp(16px,1.8vw,19px);overflow-wrap:anywhere}
+.copy{margin-top:12px;min-height:44px;padding:0 16px;border-radius:8px;background:#19f0a014;color:var(--acc);border:1px solid #19f0a055;font:inherit;font-weight:700;cursor:pointer}
+.copy:focus-visible{outline:3px solid var(--acc2)}
+footer{margin-top:50px;color:var(--dim);font-size:14px;border-top:1px solid var(--line);padding-top:20px}
+@media(max-width:860px){.ct{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="contact" class="band"><div class="wrap">
+  <p class="kick">// contact</p>
+  <h2>Let's secure something together</h2>
+  <p class="sub">Open to SOC analyst (Level 1), junior security analyst, cyber security graduate and junior GRC roles anywhere in Ireland. Stamp 1G with full-time work permission; happy to relocate and work shifts.</p>
+  <div class="ct">
+    <div class="cbox"><span>EMAIL</span><b>prasannamadala28@gmail.com</b><br><button class="copy" data-v="prasannamadala28@gmail.com">Copy email</button></div>
+    <div class="cbox"><span>LINKEDIN</span><b><a href="https://www.linkedin.com/in/prasannamadala">linkedin.com/in/prasannamadala</a></b></div>
+  </div>
+  <footer>© Prasanna Kumar Madala · Athlone, Ireland</footer>
+</div></section>
+
+<script>
+{
+const ns='http://www.w3.org/2000/svg';
+const ipG=document.getElementById('ips'),lnG=document.getElementById('lines'),slG=document.getElementById('slots');
+for(let i=0;i<55;i++){
+  const c=i%11,r=Math.floor(i/11),x=28+c*14,y=56+r*44+(c%2)*10,hot=r===4;
+  const d=document.createElementNS(ns,'circle');
+  d.setAttribute('cx',x);d.setAttribute('cy',y);d.setAttribute('r',hot?4.2:3.2);
+  d.setAttribute('fill',hot?'#ff3d5a':'#3b6f86');ipG.appendChild(d);
+  if(i%3===0||hot){
+    const p=document.createElementNS(ns,'path'),ty=150+(i%9)*20;
+    p.setAttribute('d',`M${x+4} ${y} C 250 ${y}, 290 ${ty}, 360 ${ty}`);
+    p.setAttribute('fill','none');p.setAttribute('stroke',hot?'#ff3d5a':'#19f0a0');
+    p.setAttribute('stroke-width',hot?1.6:1.1);p.setAttribute('opacity',hot?.85:.35);
+    p.setAttribute('class','flow'+(hot?' hot':''));lnG.appendChild(p);
+  }
+}
+for(let i=0;i<7;i++){
+  const s=document.createElementNS(ns,'rect');
+  s.setAttribute('x',374);s.setAttribute('y',140+i*24);s.setAttribute('width',122);s.setAttribute('height',14);s.setAttribute('rx',3);
+  s.setAttribute('fill','#ffffff10');slG.appendChild(s);
+  const l=document.createElementNS(ns,'circle');
+  l.setAttribute('cx',486);l.setAttribute('cy',147+i*24);l.setAttribute('r',3);l.setAttribute('fill',i===2||i===5?'#ff3d5a':'#19f0a0');slG.appendChild(l);
+}
+
+const roles=['SOC Analyst (Level 1)','Junior Security Analyst','Cyber Security Graduate','Threat Detection · Splunk'];
+const el=document.getElementById('typed');
+const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+if(!still){let ri=0,ci=roles[0].length,del=true;
+  const tick=()=>{const w=roles[ri];
+    if(del){ci--;if(ci<=0){del=false;ri=(ri+1)%roles.length}}
+    else{ci++;if(ci>=roles[ri].length){del=true;el.textContent=roles[ri];return setTimeout(tick,1800)}}
+    el.textContent=roles[ri].slice(0,Math.max(ci,0));setTimeout(tick,del?35:70)};
+  setTimeout(tick,2000);}
+
+const icon=(d)=>`<svg viewBox="0 0 28 28" fill="none" stroke="#19f0a0" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">${d}</svg>`;
+const cards=[
+ [icon('<rect x="3" y="5" width="22" height="15" rx="2"/><path d="M7 15l4-4 3 3 5-5M10 24h8"/>'),'Monitor','Watch logs and dashboards in Splunk for suspicious login activity.'],
+ [icon('<circle cx="12" cy="12" r="7"/><path d="M17 17l7 7"/>'),'Investigate','Dig into source IPs, patterns and timelines behind an alert.'],
+ [icon('<path d="M14 3l11 20H3z"/><path d="M14 11v5M14 20v.5"/>'),'Triage','Separate real attacks from false positives and set severity.'],
+ [icon('<path d="M14 24V6M7 13l7-7 7 7"/>'),'Escalate & document','Hand confirmed threats to Level 2 with clear, accurate records.']
+];
+document.getElementById('cards').innerHTML=cards.map(([i,t,d])=>`<div class="card"><div class="ico">${i}</div><h3>${t}</h3><p>${d}</p></div>`).join('');
+
+const chips=(id,a)=>document.getElementById(id).innerHTML=a.map(t=>`<span>${t}</span>`).join('');
+chips('sk1',['Splunk SIEM','Log analysis','Alert triage','False-positive analysis','Investigating unauthorised access','Linux (Ubuntu)','AWS EC2 & security groups','Python','Incident documentation']);
+chips('sk2',['Incident response lifecycle','Vulnerability management','CVE & CVSS','ISO 27001','NIST CSF','GDPR','Risk & security controls','Network security','Cryptography','Malware types']);
+chips('sk3',['Windows & Active Directory security','EDR tools','AWS GuardDuty','MITRE ATT&CK mapping','CompTIA Security+']);
+
+const tl=[
+ ['hot','Sept 2025 – Sept 2026','MSc Software Design with Cyber Security (2.1)','Technological University of the Shannon, Athlone',['AI-based SSH brute-force detection research','Peer-reviewed and presented at ICECER 2026, Istanbul']],
+ ['','Jan 2026 – present','Barista / Customer Service Assistant','Costa Coffee, Ireland',['Calm decisions and escalation under pressure','Rotating shifts alongside full-time MSc study']],
+ ['','Jul 2024 – Aug 2025','Sales & Customer Service Executive','AJ Supplements Pvt. Ltd., India',['Handled cases from first contact to resolution','Kept accurate records of every case']],
+ ['hot','Jun 2020 – May 2024','BTech Computer Science and Engineering','Vignan University, India',['Student Activity Council member']]
+];
+document.getElementById('tl').innerHTML=tl.map(([c,w,t,p,b])=>`<div class="ev ${c}"><div class="when">${w}</div><h3>${t}</h3><div class="where">${p}</div><ul>${b.map(x=>`<li>${x}</li>`).join('')}</ul></div>`).join('');
+
+const sh='<svg viewBox="0 0 40 40"><path d="M20 3l14 6v10c0 9-6 15-14 18C12 34 6 28 6 19V9z" fill="#19f0a012" stroke="#19f0a0" stroke-width="2"/><path d="M14 20l4 4 8-8" fill="none" stroke="#19f0a0" stroke-width="2.4"/></svg>';
+const certs=[['Network Security','TryHackMe · Nov 2025'],['Applied Cryptography','TryHackMe · Apr 2026'],['Cloud Computing','NPTEL'],['Business English Certificate','Cambridge']];
+document.getElementById('certs').innerHTML=certs.map(([n,s])=>`<div class="cert">${sh}<div><b>${n}</b><small>${s}</small></div></div>`).join('');
+
+const lines=[
+ ['$ ','b','collect --host aws-ec2-ubuntu --log auth.log --days ~21'],
+ ['> ','','merged rotated logs into one timeline'],
+ ['$ ','b','splunk dashboards --view ssh_logins'],
+ ['> ','r','unique attacker IPs: 55 (one coordinated range)'],
+ ['$ ','b','model --isolation-forest --baseline lof'],
+ ['> ','g','F1 0.356 @ 5.1% false positives (>5x baseline)'],
+ ['$ ','b','validate --hydra-test && tune --contamination'],
+ ['> ','g','F1 0.579  ✓ detection confirmed']
+];
+const term=document.getElementById('term');
+const render=n=>term.innerHTML=lines.slice(0,n).map(([p,c,t])=>`<span class="${p.trim()==='$'?'b':''}">${p}</span><span class="${c}">${t}</span>`).join('\n');
+if(still){render(lines.length)}else{let n=0;const step=()=>{render(++n);if(n<lines.length)setTimeout(step,650);else setTimeout(()=>{n=0;step()},5000)};step();}
+
+document.querySelectorAll('.copy').forEach(b=>b.addEventListener('click',async()=>{
+  const old=b.textContent;
+  try{await navigator.clipboard.writeText(b.dataset.v);b.textContent='Copied ✓'}catch(e){b.textContent='Select and copy above'}
+  setTimeout(()=>b.textContent=old,1800);
+}));
+}
+</script>
+</body>
+</html>
